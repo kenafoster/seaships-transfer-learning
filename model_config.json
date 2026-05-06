@@ -1,0 +1,12 @@
+{
+"num_classes": 7,
+"index2label": {
+"0": "background",
+"1": "bulk cargo carrier",
+"2": "container ship",
+"3": "fishing boat",
+"4": "general cargo ship",
+"5": "ore carrier",
+"6": "passenger ship"
+}
+}

@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.vscode/
+
+
+# Unzipped images and dataset artifacts
+data_splits.json
+seaships.coco/
+seaships_sample/
+images/
+
+# Model artifacts and outputs
+saved_models/
+*.pt
+*.pth
+
+# Metrics and reports
+plots/
+report/
