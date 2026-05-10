@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - pytorch
 dependencies:
-  - python=3.12
+  - python=3.11
   - pip
   - ipykernel
   - numpy=1.26.4
@@ -14,5 +14,5 @@ dependencies:
   - pytorch=2.9.1
   - torchvision=0.24.1
   - pip:
-      - checkmaite==0.2.0
+      - git+https://github.com/openteams-ai/checkmaite.git@cf1b6a521749567d26beeb16f7f6c923e7ffa560
       - maite==0.9.2
